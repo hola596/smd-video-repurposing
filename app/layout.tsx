@@ -81,7 +81,7 @@ const jsonLd = {
       description:
         'Servicio profesional Done-For-You: reciclo videos largos en clips cortos para Reels, TikTok y YouTube Shorts.',
       priceRange: '$45 - $400 USD',
-      telephone: '+5491127887093',
+      telephone: '+5491178122565',
       email: 'hola@serviciodemarketingdigital.com',
       areaServed: {
         '@type': 'AdministrativeArea',

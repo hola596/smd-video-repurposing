@@ -75,13 +75,13 @@ export default function Footer({ onOpenPrivacy, onOpenTerms }: FooterProps) {
             </h4>
             <div className="space-y-2.5 text-xs">
               <a
-                href="https://wa.me/5491127887093?text=Hola%20Alan,%20quiero%20consultar%20sobre%20el%20servicio%20de%20videos"
+                href="https://wa.me/5491178122565?text=Hola%20Alan%2C%20quiero%20consultar%20sobre%20el%20servicio%20de%20videos%20(desde%20video.serviciodemarketingdigital.com)"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 p-2.5 rounded-card bg-carbon border border-graphite hover:border-slate text-bone transition-all group"
               >
                 <MessageCircle className="w-4 h-4 text-emerald-500 group-hover:scale-110 transition-transform" />
-                <span>WhatsApp: +54 9 11 2788-7093</span>
+                <span>WhatsApp: +54 9 11 7812-2565</span>
                 <ArrowUpRight className="w-3.5 h-3.5 ml-auto text-fog group-hover:text-bone" />
               </a>
 

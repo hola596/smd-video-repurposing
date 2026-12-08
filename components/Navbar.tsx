@@ -36,7 +36,7 @@ export default function Navbar({ onOpenDemo }: NavbarProps) {
   ];
 
   const whatsappDemoUrl =
-    'https://wa.me/5491127887093?text=Hola%20Alan,%20quiero%20probar%20un%20clip%20gratis%20de%20mi%20%C3%BAltimo%20video';
+    'https://wa.me/5491178122565?text=Hola%20Alan%2C%20quiero%20probar%20un%20clip%20gratis%20de%20mi%20%C3%BAltimo%20video%20(desde%20video.serviciodemarketingdigital.com)';
 
   // Fun Mobile Header Interaction Handler
   const handleFunMobileClick = () => {

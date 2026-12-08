@@ -57,7 +57,7 @@ export default function SecureContactForm() {
 
     // Build formatted summary message for WhatsApp
     const lines = [
-      '¡Hola Alan! Vengo desde tu web y quiero solicitar mi prueba gratuita de 1 clip.',
+      '¡Hola Alan! Vengo desde video.serviciodemarketingdigital.com y quiero solicitar mi prueba gratuita de 1 clip.',
       '',
       '📋 *RESUMEN DE MI SOLICITUD:*',
       `👤 *Nombre:* ${formData.name.trim()}`,
@@ -71,7 +71,7 @@ export default function SecureContactForm() {
     }
 
     const whatsappMessage = lines.join('\n');
-    const targetUrl = `https://wa.me/5491127887093?text=${encodeURIComponent(whatsappMessage)}`;
+    const targetUrl = `https://wa.me/5491178122565?text=${encodeURIComponent(whatsappMessage)}`;
     setLastWhatsappUrl(targetUrl);
 
     // Backup: Send async to /api/contact in background (fails silently if offline, WhatsApp is primary)
@@ -292,7 +292,7 @@ export default function SecureContactForm() {
             </div>
 
             <p className="text-center text-[11px] text-fog pt-1">
-              Al hacer clic, se abrirá WhatsApp con el resumen de tus datos listo para enviar a Alan (+54 9 11 2788-7093) en 1 toque.
+              Al hacer clic, se abrirá WhatsApp con el resumen de tus datos listo para enviar a Alan (+54 9 11 7812-2565) en 1 toque.
             </p>
           </form>
         )}

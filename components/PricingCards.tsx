@@ -26,7 +26,7 @@ export default function PricingCards() {
         'Formato para Reels, TikTok y YouTube Shorts',
       ],
       ctaText: currency === 'USD' ? 'Elegir Pack 12 Clips ($320 USD)' : 'Elegir Pack 12 Clips ($390.000 ARS)',
-      whatsappMessage: 'Hola Alan, quiero contratar el Pack Esencial de 12 clips al mes.',
+      whatsappMessage: 'Hola Alan, quiero contratar el Pack Esencial de 12 clips al mes (desde video.serviciodemarketingdigital.com).',
     },
     {
       name: 'Pack Growth',
@@ -48,7 +48,7 @@ export default function PricingCards() {
         'Soporte prioritario por WhatsApp directo con Alan',
       ],
       ctaText: currency === 'USD' ? 'Elegir Pack 24 Clips ($570 USD)' : 'Elegir Pack 24 Clips ($690.000 ARS)',
-      whatsappMessage: 'Hola Alan, quiero contratar el Pack Growth de 24 clips al mes. Solicito mi clip de prueba gratis.',
+      whatsappMessage: 'Hola Alan, quiero contratar el Pack Growth de 24 clips al mes. Solicito mi clip de prueba gratis (desde video.serviciodemarketingdigital.com).',
     },
     {
       name: 'Pack Omnipresencia B2B',
@@ -70,11 +70,11 @@ export default function PricingCards() {
         'Soporte VIP 24/7 y canal exclusivo en Slack / WhatsApp',
       ],
       ctaText: currency === 'USD' ? 'Elegir Omnipresencia ($850 USD)' : 'Elegir Omnipresencia ($990.000 ARS)',
-      whatsappMessage: 'Hola Alan, me interesa el Pack Omnipresencia B2B de 36-40 clips al mes para mi empresa.',
+      whatsappMessage: 'Hola Alan, me interesa el Pack Omnipresencia B2B de 36-40 clips al mes para mi empresa (desde video.serviciodemarketingdigital.com).',
     },
   ];
 
-  const officialWhatsapp = '5491127887093';
+  const officialWhatsapp = '5491178122565';
 
   return (
     <div className="w-full space-y-10">

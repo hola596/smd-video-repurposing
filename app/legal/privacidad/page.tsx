@@ -45,7 +45,7 @@ export default function PrivacyPolicyPage() {
               <a href="mailto:hola@serviciodemarketingdigital.com" className="text-copper hover:underline">
                 hola@serviciodemarketingdigital.com
               </a>{' '}
-              y WhatsApp (+54 9 11 2788-7093).
+              y WhatsApp (+54 9 11 7812-2565).
             </p>
           </section>
 

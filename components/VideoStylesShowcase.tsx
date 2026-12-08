@@ -220,9 +220,9 @@ export default function VideoStylesShowcase() {
     }
   };
 
-  const whatsappStyleUrl = `https://wa.me/5491127887093?text=Hola%20Alan,%20me%20interesa%20aplicar%20el%20formato%20"${encodeURIComponent(
+  const whatsappStyleUrl = `https://wa.me/5491178122565?text=Hola%20Alan,%20me%20interesa%20aplicar%20el%20formato%20"${encodeURIComponent(
     activeStyle.name
-  )}"%20a%20mis%20videos`;
+  )}"%20a%20mis%20videos%20(desde%20video.serviciodemarketingdigital.com)`;
 
   return (
     <section

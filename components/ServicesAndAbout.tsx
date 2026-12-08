@@ -80,7 +80,7 @@ export default function ServicesAndAbout() {
 
               <div className="pt-4 flex flex-wrap items-center gap-4">
                 <a
-                  href="https://wa.me/5491127887093?text=Hola%20Alan,%20quiero%20conocer%20m%C3%A1s%20sobre%20el%20servicio%20de%20repurposing%20de%20video"
+                  href="https://wa.me/5491178122565?text=Hola%20Alan%2C%20quiero%20conocer%20m%C3%A1s%20sobre%20el%20servicio%20de%20repurposing%20de%20video%20(desde%20video.serviciodemarketingdigital.com)"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-6 py-3 rounded-pill bg-paper-white hover:bg-bone text-obsidian text-xs font-semibold tracking-wider flex items-center gap-2 transition-all shadow-md hover:scale-105"
@@ -89,7 +89,7 @@ export default function ServicesAndAbout() {
                   <ArrowUpRight className="w-4 h-4" />
                 </a>
                 <span className="text-xs text-fog font-mono">
-                  +54 9 11 2788-7093
+                  +54 9 11 7812-2565
                 </span>
               </div>
             </div>

@@ -55,13 +55,13 @@ export default function InstantQuoteCalculator() {
   const whatsappText =
     billingMode === 'single'
       ? encodeURIComponent(
-          'Hola Alan, vi la opción de 1 video individual en la web ($45 USD). Quiero solicitar mi clip demo gratis primero.'
+          'Hola Alan, vi la opción de 1 video individual en la web ($45 USD). Quiero solicitar mi clip demo gratis primero (desde video.serviciodemarketingdigital.com).'
         )
       : encodeURIComponent(
-          `Hola Alan, usé el cotizador de la web para ${videoCount} videos largos al mes. Quiero solicitar mi clip demo gratis.`
+          `Hola Alan, usé el cotizador de la web para ${videoCount} videos largos al mes. Quiero solicitar mi clip demo gratis (desde video.serviciodemarketingdigital.com).`
         );
 
-  const whatsappUrl = `https://wa.me/5491127887093?text=${whatsappText}`;
+  const whatsappUrl = `https://wa.me/5491178122565?text=${whatsappText}`;
 
   return (
     <div className="w-full max-w-[840px] mx-auto">

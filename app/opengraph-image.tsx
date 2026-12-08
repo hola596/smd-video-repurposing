@@ -98,7 +98,7 @@ export default async function Image() {
               fontFamily: 'sans-serif',
             }}
           >
-            Demo 100% Gratis • WhatsApp: +54 9 11 2788-7093
+            Demo 100% Gratis • WhatsApp: +54 9 11 7812-2565
           </div>
           <div
             style={{
